@@ -1,4 +1,4 @@
-                                                  # **SEARCH ENGINE**
+# **Search Engine**
 
 ## **Functionality:**
 
